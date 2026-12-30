@@ -1339,9 +1339,75 @@ header.topbar .brand-logo {
 
 .planning-card{background:#fff;border:1px solid #dce5ed;border-radius:12px;padding:9px;margin:8px 0;min-width:0}.planning-card h3{font-size:14px;margin:0 0 4px}.planning-card p{font-size:11px;margin:0 0 7px}.planning-card label{font-size:11px;margin:5px 0 3px}.planning-card .planning-actions{gap:7px;margin:7px 0}.planning-card .primary-btn{padding:8px 10px;font-size:11px}.planning-card .room-analysis-stat{padding:6px 8px;min-width:90px}.planning-card .room-analysis-stat strong{font-size:16px}.planning-card h3{margin:0 0 6px;color:#173c59}.planning-card p{margin:0 0 12px;color:#607487;font-size:13px}.planning-card label{display:block;font-size:12px;font-weight:700;color:#40576b;margin:8px 0 5px}.planning-select{width:100%;max-width:100%;border:1px solid #cbd8e3;border-radius:9px;padding:8px;background:#fff;color:#19364d;min-height:38px}.mutual-dropdown{position:relative;margin-top:6px}.mutual-dropdown-trigger{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 11px;border:1px solid #cbd8e3;border-radius:9px;background:#fff;color:#19364d;text-align:left;cursor:pointer}.mutual-dropdown-trigger .mutual-summary{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mutual-dropdown-menu{position:absolute;z-index:30;top:calc(100% + 4px);left:0;right:0;background:#fff;border:1px solid #cbd8e3;border-radius:10px;padding:8px;box-shadow:0 10px 28px #173c5924;max-height:300px;overflow:auto}.mutual-dropdown-menu[hidden]{display:none}.mutual-dropdown-menu input[type=search]{width:100%;padding:8px;border:1px solid #d4dfe8;border-radius:7px;margin-bottom:7px}.mutual-instructor-list{display:grid;grid-template-columns:1fr;gap:4px}.mutual-instructor-option{display:flex!important;align-items:center;gap:7px;margin:0!important;padding:6px 8px;border:1px solid #e1e9ef;border-radius:8px;font-weight:500!important}.mutual-instructor-option[hidden]{display:none!important}.mutual-instructor-option input{accent-color:#174c70}.mutual-dropdown-tools{display:flex;justify-content:space-between;gap:8px;margin:4px 0 7px;font-size:12px}.mutual-dropdown-tools button{border:0;background:none;color:#17577d;cursor:pointer;font-weight:700}.room-analysis-summary{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.room-analysis-stat{background:#eef4f8;border:1px solid #dce6ee;border-radius:9px;padding:9px 12px;min-width:115px}.room-analysis-stat strong{display:block;font-size:20px;color:#173c59}.room-candidate{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px;border:1px solid #e0e8ef;border-radius:9px;margin:6px 0}.room-candidate small{display:block;color:#63788a;margin-top:3px}.room-available{font-weight:700;color:#16734d}.planning-actions{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:10px 0}.planning-actions label{margin:0}.planning-actions select{padding:8px;border:1px solid #cbd8e3;border-radius:8px}.planning-actions .primary-btn{margin-left:auto}.room-swap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.room-swap-grid>.planning-card{margin:8px 0}.room-slot-dropdown-menu{max-height:320px}.room-slot-option-list{display:flex;flex-direction:column;gap:6px}.room-slot-day{border:1px solid #e1e9ef;border-radius:8px;padding:6px}.room-slot-day-heading{font-size:11px;font-weight:800;color:#173c59;padding:2px 4px 5px}.room-slot-option{display:flex!important;align-items:center;gap:7px;margin:2px 0!important;padding:5px 6px!important;border-radius:6px;background:#f8fafc;font-weight:500!important}.room-slot-option input{accent-color:#174c70;flex:0 0 auto}.room-slot-option span{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;font-size:11px}.room-slot-option small{color:#697d8d;font-size:10px;white-space:nowrap}.room-swap-preview{margin:10px 0;padding:10px;border-radius:9px;background:#f1f6fa;color:#25445d;font-size:13px}.planning-card .primary-btn{margin-top:8px}.room-select-help{display:block;color:#65798a;font-size:10px;margin:4px 0 8px}@media(max-width:760px){.room-swap-grid{grid-template-columns:1fr}.planning-actions .primary-btn{margin-left:0;width:100%}}
 
-</style>
-  <title>Faculty Timetable &amp; Slot Finder | IQRA University H-9 Campus · v30</title>
+
+
+.vacant-room-opening{display:flex;flex-direction:column;gap:3px;padding:7px 6px;margin:4px 2px;border:1px solid #b9dfca;border-left:4px solid #239568;border-radius:7px;background:#eaf7ef;min-height:48px;overflow-wrap:anywhere}.vacant-room-opening strong{font-size:11px;color:#145b43}.vacant-room-opening span{font-size:10px;color:#315f4d}.vacant-calendar-track{min-height:80px;padding:3px 0;background:#fbfcfd}.vacant-room-axis{display:flex;align-items:flex-start;justify-content:center;padding-top:10px;font-size:10px;font-weight:700;color:var(--muted)}.room-availability-filters{margin:8px 0}.vacant-calendar-day{min-width:0}.vacant-calendar-day .calendar-day-head{position:sticky;top:0;z-index:1;background:#f3f7fa}</style>
+  <title>Faculty Timetable &amp; Slot Finder | IQRA University H-9 Campus · v37</title>
   <script defer src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+
+
+<style>
+/* v31 base: explicit multi-select confirmation and keyboard progression */
+.search-options{max-height:320px;overflow:hidden;display:flex;flex-direction:column;gap:0;padding:5px}
+.search-option-list{max-height:250px;overflow:auto;min-height:0}
+.dropdown-advance,.planning-dropdown-advance{display:flex;justify-content:flex-end;align-items:center;padding:7px 4px 2px;margin-top:5px;border-top:1px solid #e6edf2;background:#fff;flex:0 0 auto}
+.dropdown-enter-btn{border:0;border-radius:8px;background:#174c70;color:#fff;padding:8px 13px;font-size:11px;font-weight:800;cursor:pointer;box-shadow:0 2px 5px #173c5920}
+.dropdown-enter-btn:hover,.dropdown-enter-btn:focus-visible{background:#0f3b5b;outline:2px solid #a9cbe1;outline-offset:2px}
+.mutual-dropdown-menu{max-height:360px}
+.mutual-instructor-list,.room-slot-option-list{max-height:250px;overflow:auto}
+.room-slot-dropdown-menu{max-height:360px}
+.room-swap-preview:focus,.result-list:focus{outline:2px solid #a9cbe1;outline-offset:2px}
+</style>
+
+<style>
+/* v32: explicit multi-select checkbox filters, reliable Enter confirmation, compact room-pair results */
+.search-options{padding:7px;max-height:340px;overflow:hidden;display:flex;flex-direction:column;gap:0}
+.search-option-list{min-height:0;max-height:255px;overflow:auto;display:flex;flex-direction:column;gap:3px;padding:2px}
+.search-option{display:flex;align-items:center;gap:8px;width:100%;margin:0;padding:7px 8px;border:1px solid #e5edf2;border-radius:7px;background:#fff;color:var(--ink);font-size:11px;cursor:pointer}
+.search-option input[type=checkbox]{width:15px;height:15px;flex:0 0 15px;accent-color:#175779;margin:0}
+.search-option .multi-check{display:none}
+.search-option-label{flex:1;min-width:0;overflow-wrap:anywhere}
+.filter-dropdown-tools{display:flex;justify-content:space-between;align-items:center;padding:2px 4px 7px;margin:0 0 5px;border-bottom:1px solid #e7edf2}
+.filter-dropdown-tools button{border:0;background:transparent;color:#17577d;padding:4px 7px;font-size:11px;font-weight:800;cursor:pointer}
+.filter-dropdown-tools button:hover,.filter-dropdown-tools button:focus-visible{background:#edf4f8;border-radius:6px;outline:2px solid #a9cbe1;outline-offset:1px}
+.dropdown-advance{position:relative;z-index:1}
+.room-candidate{padding:6px 8px;margin:4px 0;gap:7px;align-items:flex-start;border-radius:8px}
+.room-candidate-main{min-width:0;flex:1}
+.room-candidate-main>strong{display:block;font-size:11px;line-height:1.2;color:#173c59}
+.room-candidate-main>small{font-size:9px;line-height:1.2;margin-top:2px}
+.room-pair-class{display:flex;gap:5px;align-items:baseline;min-width:0;margin-top:2px;font-size:9px;line-height:1.2}
+.room-pair-class b{flex:0 0 auto;max-width:42%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#40576b;font-weight:700}
+.room-pair-class span{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#63788a;overflow-wrap:anywhere}
+.room-candidate .room-available{flex:0 0 auto;font-size:9px;line-height:1.2;white-space:nowrap;padding:3px 5px;border-radius:5px;background:#edf7f1}
+@media(max-width:560px){.room-candidate{gap:5px}.room-pair-class b{max-width:38%}}
+
+/* v34: calendar-style mutual availability results */
+.mutual-calendar-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 3px;color:#173c59}
+.mutual-calendar-heading strong{font-size:13px}
+.mutual-calendar-heading span{font-size:10px;color:#617789;font-weight:700}
+.mutual-calendar-note{font-size:10px;color:#63798a;margin:0 0 8px}
+.mutual-free-calendar{grid-template-columns:38px repeat(var(--day-count),minmax(0,1fr))!important;gap:5px!important;min-width:0!important;width:100%!important;overflow:visible!important}
+.mutual-free-calendar .week-time-axis{height:420px!important;width:38px!important;min-width:38px!important}
+.mutual-free-calendar .week-hour-label{font-size:8px!important}
+.mutual-free-calendar .calendar-day{width:100%!important;min-width:0!important;max-width:100%!important}
+.mutual-free-calendar .calendar-day-head{height:34px!important;padding:6px 3px!important;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px!important;font-size:9px!important;text-align:center}
+.mutual-free-calendar .calendar-day-head small{font-size:7px!important}
+.mutual-free-calendar .calendar-track{height:420px!important;min-height:420px!important;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 41px,#e5edf0 41px,#e5edf0 42px)!important;overflow:hidden!important}
+.mutual-free-event{z-index:1;border-left:3px solid #16845a!important;background:#e4f5ec!important;color:#155b40!important;padding:4px 3px!important;justify-content:center;gap:2px!important;cursor:pointer;box-shadow:0 1px 3px rgba(17,83,57,.12)!important}
+.mutual-free-event-time{font-size:8px!important;line-height:1.1!important;overflow-wrap:anywhere;color:#145d42}
+.mutual-free-event-duration{font-size:7px!important;line-height:1.1!important;color:#39775d;overflow-wrap:anywhere}
+.mutual-free-day .calendar-no-classes{font-size:8px;padding:0 2px;line-height:1.2}
+.mutual-calendar-legend{display:flex;align-items:center;gap:6px;font-size:9px;color:#617789;margin:8px 0 2px}
+.mutual-calendar-legend span{display:inline-block;width:10px;height:10px;border-radius:3px;background:#e4f5ec;border:1px solid #16845a}
+.mutual-selected-slot{font-size:10px;color:#155b40;background:#edf8f2;border:1px solid #cce9d8;border-radius:7px;padding:7px 8px;margin-top:8px}
+.mutual-calendar-instructors{margin-top:7px;font-size:10px;color:#526a7c}
+.mutual-calendar-instructors summary{cursor:pointer;font-weight:700}
+.mutual-calendar-instructors div{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.mutual-calendar-instructors div span{background:#f0f4f7;border-radius:5px;padding:3px 6px}
+@media(max-width:979px){.mutual-free-calendar{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mutual-free-calendar .week-time-axis{display:none!important}.mutual-free-calendar .calendar-day{margin-bottom:3px}}
+@media(max-width:420px){.mutual-free-calendar{grid-template-columns:1fr!important}.mutual-free-calendar .calendar-day-head{flex-direction:row;justify-content:space-between;padding:6px 8px!important}.mutual-free-event-time{font-size:9px!important}}
+
+</style>
 
 </head>
 <body>
@@ -1396,7 +1462,7 @@ header.topbar .brand-logo {
           <div class="search-select" data-filter-id="facultyStatusFilter">
             <div class="search-input-row"><input id="facultyStatusFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="facultyStatusFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="Search faculty status"><button class="search-toggle" type="button" aria-label="Show faculty status options">▾</button></div>
             <div id="facultyStatusFilterSelected" class="selected-chips" aria-live="polite"></div>
-            <div id="facultyStatusFilterSuggestions" class="search-options" role="listbox" aria-multiselectable="true" hidden></div>
+            <div id="facultyStatusFilterSuggestions" class="search-options" hidden></div>
           </div>
         </div>
         <div class="field">
@@ -1404,7 +1470,7 @@ header.topbar .brand-logo {
           <div class="search-select" data-filter-id="instructorFilter">
             <div class="search-input-row"><input id="instructorFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="instructorFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="Search and select instructors"><button class="search-toggle" type="button" aria-label="Show instructor options">▾</button></div>
             <div id="instructorFilterSelected" class="selected-chips" aria-live="polite"></div>
-            <div id="instructorFilterSuggestions" class="search-options" role="listbox" aria-multiselectable="true" hidden></div>
+            <div id="instructorFilterSuggestions" class="search-options" hidden></div>
           </div>
         </div>
         <div class="field">
@@ -1412,7 +1478,7 @@ header.topbar .brand-logo {
           <div class="search-select" data-filter-id="dayFilter">
             <div class="search-input-row"><input id="dayFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="dayFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="Search and select days"><button class="search-toggle" type="button" aria-label="Show day options">▾</button></div>
             <div id="dayFilterSelected" class="selected-chips" aria-live="polite"></div>
-            <div id="dayFilterSuggestions" class="search-options" role="listbox" aria-multiselectable="true" hidden></div>
+            <div id="dayFilterSuggestions" class="search-options" hidden></div>
           </div>
         </div>
         <div class="field">
@@ -1420,7 +1486,7 @@ header.topbar .brand-logo {
           <div class="search-select" data-filter-id="typeFilter">
             <div class="search-input-row"><input id="typeFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="typeFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="Search and select class types"><button class="search-toggle" type="button" aria-label="Show class type options">▾</button></div>
             <div id="typeFilterSelected" class="selected-chips" aria-live="polite"></div>
-            <div id="typeFilterSuggestions" class="search-options" role="listbox" aria-multiselectable="true" hidden></div>
+            <div id="typeFilterSuggestions" class="search-options" hidden></div>
           </div>
         </div>
       </div>
@@ -1428,7 +1494,7 @@ header.topbar .brand-logo {
 
     <section class="panel settings-panel">
       <div class="section-heading">
-        <div><span class="step-tag">STEP 3</span><h2>Availability Settings</h2></div>
+        <div><h2>Availability Settings</h2></div>
       </div>
       <div class="settings-grid">
         <div class="field">
@@ -1500,8 +1566,13 @@ header.topbar .brand-logo {
         <p class="classification-note"><strong>Classification:</strong> Cr Hrs = 1 is a lab; Cr Hrs = 2 or 3 is a course. Faculty status: P = Permanent, V = Visiting, A = Adjunct. Repeated periods are grouped under one instructor.</p>
       </section>
       <section id="planningView" class="panel tab-panel" hidden>
-        <div class="view-title"><div><h3>Teaching schedule planning</h3><small>Find common availability and review room-exchange possibilities without changing the timetable.</small></div></div>
-        <div class="room-swap-grid">
+        <div class="view-title"><div><h3>Teaching schedule planning</h3><small>Find common instructor availability, review room exchanges, and identify vacant rooms for makeup classes.</small></div></div>
+        <div class="planning-ribbon-bar" role="tablist" aria-label="Planning categories">
+          <button id="instructorsCommonSlotsTab" class="planning-ribbon active" type="button" role="tab" aria-selected="true" aria-controls="instructorsCommonSlotsPanel" tabindex="0" data-planning-panel="instructorsCommonSlotsPanel">Instructors Common Slots</button>
+          <button id="roomSwappingTab" class="planning-ribbon" type="button" role="tab" aria-selected="false" aria-controls="roomSwappingPanel" tabindex="-1" data-planning-panel="roomSwappingPanel">Room Swapping</button>
+          <button id="availableVacantRoomTab" class="planning-ribbon" type="button" role="tab" aria-selected="false" aria-controls="vacantRoomsView" tabindex="-1" data-planning-panel="vacantRoomsView">Available Vacant Room</button>
+        </div>
+        <div id="instructorsCommonSlotsPanel" class="planning-subpanel" role="tabpanel" aria-labelledby="instructorsCommonSlotsTab">
         <section class="planning-card">
           <h3>Common / mutual free slots</h3>
           <p>Select two or more instructors to find periods when everyone is available at the same time.</p>
@@ -1512,29 +1583,73 @@ header.topbar .brand-logo {
               <input id="mutualInstructorSearch" type="search" placeholder="Search instructors…" aria-label="Search instructors">
               <div class="mutual-dropdown-tools"><button id="mutualSelectAll" type="button">Select all</button><button id="mutualClearAll" type="button">Clear</button></div>
               <div id="mutualInstructorSelect" class="mutual-instructor-list"></div>
+              <div class="planning-dropdown-advance"><button id="mutualConfirmBtn" class="dropdown-enter-btn" type="button">Enter / Continue →</button></div>
             </div>
           </div>
-          <div class="planning-actions"><label for="mutualMinDuration">Minimum common free time</label><select id="mutualMinDuration"><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option><option value="90">1 hour 30 minutes</option><option value="120">2 hours</option></select><button id="findMutualBtn" class="primary-btn" type="button">Find mutual free slots</button></div>
-          <div id="mutualResults" class="result-list"><div class="empty-state">Choose at least two instructors and find their common free periods.</div></div>
+          <div class="planning-actions"><label for="mutualMinDuration">Minimum common free time</label><select id="mutualMinDuration"><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option><option value="90">1 hour 30 minutes</option><option value="120">2 hours</option></select></div>
+          <div id="mutualResults" class="result-list" tabindex="-1"><div class="empty-state">Select at least two instructors. Common free periods will appear automatically.</div></div>
         </section>
+        </div>
+        <div id="roomSwappingPanel" class="planning-subpanel" role="tabpanel" aria-labelledby="roomSwappingTab" hidden>
         <section class="planning-card">
           <h3>Room availability at the same time</h3>
-          <p>Choose a day and teaching period to see which classes and rooms could be exchanged without causing another room clash. This is an analysis only; it does not change room assignments.</p>
-          <label for="roomSlotDropdownButton">Day and time slot</label>
-          <div class="mutual-dropdown room-slot-dropdown">
-            <button id="roomSlotDropdownButton" class="mutual-dropdown-trigger" type="button" aria-expanded="false" aria-controls="roomSlotDropdownMenu"><span id="roomSlotDropdownSummary" class="mutual-summary">Choose day and time slots</span><span aria-hidden="true">▾</span></button>
-            <div id="roomSlotDropdownMenu" class="mutual-dropdown-menu room-slot-dropdown-menu" hidden>
-              <div class="mutual-dropdown-tools"><button id="roomSlotSelectAll" type="button">Select all</button><button id="roomSlotClearAll" type="button">Clear</button></div>
-              <div id="roomSlotOptionList" class="room-slot-option-list"></div>
-            </div>
+          <p>Review simultaneous classes by day and time, then identify potential room exchanges. This is an analysis only; it does not change room assignments.</p>
+          <div class="vacant-room-controls vacant-filter-controls room-availability-filters">
+            <div class="vacant-filter-field"><label for="roomDayFilter">Day</label><div class="search-select vacant-search-select" data-vacant-filter="roomDays"><div class="search-input-row"><input id="roomDayFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="roomDayFilterSuggestions" aria-expanded="false" placeholder="All working days"><button class="search-toggle" type="button" aria-label="Show day options">▾</button></div><div id="roomDayFilterSelected" class="selected-chips"></div><div id="roomDayFilterSuggestions" class="search-options" hidden></div></div></div>
+            <div class="vacant-filter-field"><label for="roomTimeFilter">Time slot (30-minute intervals)</label><div class="search-select vacant-search-select" data-vacant-filter="roomTimes"><div class="search-input-row"><input id="roomTimeFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="roomTimeFilterSuggestions" aria-expanded="false" placeholder="All time slots"><button class="search-toggle" type="button" aria-label="Show time options">▾</button></div><div id="roomTimeFilterSelected" class="selected-chips"></div><div id="roomTimeFilterSuggestions" class="search-options" hidden></div></div></div>
           </div>
-          <small class="room-select-help">Choose one or more slots. Uncheck any selected slot to remove it.</small>
-          <div id="roomSwapPreview" class="room-swap-preview">Select a day and time to analyse potential room exchanges.</div>
+          <small class="room-select-help">Select multiple days and 30-minute time slots. Use Select all, Clear, or Enter / Next.</small>
+          <div id="roomSlotOptionList" hidden></div>
+          <div id="roomSwapPreview" class="room-swap-preview" tabindex="-1">Select a day and time to analyse potential room exchanges.</div>
           <div id="roomAnalysisResults" class="result-list"><div class="empty-state">Potential room exchanges will appear here.</div></div>
         </section>
         </div>
+<section id="vacantRoomsView" class="planning-subpanel vacant-rooms-tab" role="tabpanel" aria-labelledby="availableVacantRoomTab" hidden>
+        <div class="view-title vacant-tab-title"><div><h3>Available Vacant Room</h3><small class="calendar-hint">Find available rooms for makeup classes using the filters below.</small></div></div>
+        <section class="planning-card makeup-room-report standalone-makeup-report" aria-labelledby="vacantRoomHeading">
+          <div class="makeup-room-report-heading">
+            <div><h4 id="vacantRoomHeading">Vacant Rooms for Makeup Classes</h4><p>Find rooms that remain free for a continuous period within the working hours.</p></div>
+            <span id="vacantRoomCount" class="count-chip">Preparing report…</span>
+          </div>
+          <div class="vacant-room-controls vacant-filter-controls">
+            <div class="vacant-filter-field">
+              <label for="vacantDayFilter">Day</label>
+              <div class="search-select vacant-search-select" data-vacant-filter="days">
+                <div class="search-input-row"><input id="vacantDayFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="vacantDayFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="All working days"><button class="search-toggle" type="button" aria-label="Show day options">▾</button></div>
+                <div id="vacantDayFilterSelected" class="selected-chips" aria-live="polite"></div>
+                <div id="vacantDayFilterSuggestions" class="search-options" hidden></div>
+              </div>
+            </div>
+            <div class="vacant-filter-field">
+              <label for="vacantRoomFilter">Room</label>
+              <div class="search-select vacant-search-select" data-vacant-filter="rooms">
+                <div class="search-input-row"><input id="vacantRoomFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="vacantRoomFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="All rooms"><button class="search-toggle" type="button" aria-label="Show room options">▾</button></div>
+                <div id="vacantRoomFilterSelected" class="selected-chips" aria-live="polite"></div>
+                <div id="vacantRoomFilterSuggestions" class="search-options" hidden></div>
+              </div>
+            </div>
+            <div class="vacant-filter-field vacant-duration-field">
+              <label for="vacantRoomMinDuration">Minimum vacant period</label>
+              <select id="vacantRoomMinDuration">
+                <option value="30">30 minutes</option><option value="60">1 hour</option><option value="90" selected>1 hour 30 minutes</option><option value="120">2 hours</option><option value="180">3 hours</option>
+              </select>
+            </div>
+              <div class="vacant-filter-field">
+                <label for="vacantAvailableTimeFilter">Available time</label>
+                <div class="search-select vacant-search-select" data-vacant-filter="times">
+                  <div class="search-input-row"><input id="vacantAvailableTimeFilter" type="search" autocomplete="off" role="combobox" aria-haspopup="listbox" aria-controls="vacantAvailableTimeFilterSuggestions" aria-autocomplete="list" aria-expanded="false" placeholder="All available times"><button class="search-toggle" type="button" aria-label="Show available time options">▾</button></div>
+                  <div id="vacantAvailableTimeFilterSelected" class="selected-chips" aria-live="polite"></div>
+                  <div id="vacantAvailableTimeFilterSuggestions" class="search-options" hidden></div>
+                </div>
+              </div>
+            </div>
+          <small class="vacant-filter-help">Select multiple days, rooms, and 30-minute availability slots. Use Select all, Clear, or Enter / Next. No selection means all options.</small>
+          <div id="vacantRoomsReport" class="vacant-rooms-report"><div class="empty-state">Vacant room windows will appear here.</div></div>
+          <p class="room-table-note">This report uses the rooms identified in the timetable and the working days/hours set above. A room is shown only when it is free for the entire displayed period.</p>
+        </section>
       </section>
       </section>
+      
     </div>
 
         <section class="panel upload-panel">
@@ -1592,6 +1707,8 @@ const HEADER_ALIASES = {
 };
 let workbook = null;
 let currentData = null;
+const VACANT_FILTER_SELECTIONS = { days: new Set(), rooms: new Set(), times: new Set(), roomDays: new Set(), roomTimes: new Set() };
+let vacantKnownRoomValues = new Set();
 let selectedFileName = '';
 let savedFileLabel = DEFAULT_FILE_LABEL;
 let isReplacing = false;
@@ -1859,19 +1976,27 @@ const FILTER_SELECTIONS = {
 const SEARCH_CHOICES = {};
 function setSearchChoices(id, values) {
   SEARCH_CHOICES[id] = values.map(item => typeof item === 'string' ? {value:item,label:item} : item);
-  const valid = new Set(SEARCH_CHOICES[id].map(item=>item.value));
   const selected = FILTER_SELECTIONS[id];
-  for (const value of [...selected]) if (!valid.has(value)) selected.delete(value);
-  if (selected.size === valid.size) selected.clear();
+  selected.clear();
+  // Default filters: all faculty statuses and class types selected.
+  // Instructor and day filters start empty, so they do not restrict results.
+  if (id === 'facultyStatusFilter' || id === 'typeFilter') {
+    for (const item of SEARCH_CHOICES[id]) selected.add(item.value);
+  }
   renderSelectedFilter(id);
 }
 function renderSelectedFilter(id) {
   const box = $(`${id}Selected`), input=$(id), selected=FILTER_SELECTIONS[id], cfg=FILTER_CONFIG[id];
   if (!box) return;
   const choices=SEARCH_CHOICES[id]||[];
-  if (!selected.size) {
+  if (selected.size === choices.length && choices.length) {
     box.innerHTML=`<span class="filter-all-chip">${esc(cfg.allLabel)}</span>`;
-    if(input) input.placeholder=cfg.placeholder;
+    if(input) input.placeholder=`All selected · ${cfg.placeholder.toLowerCase()}`;
+    return;
+  }
+  if (!selected.size) {
+    box.innerHTML='<span class="filter-all-chip">No selections</span>';
+    if(input) input.placeholder=`No selections · ${cfg.placeholder.toLowerCase()}`;
     return;
   }
   const byValue=new Map(choices.map(item=>[item.value,item.label]));
@@ -1884,14 +2009,14 @@ function showSearchSuggestions(id, queryOverride=null) {
   const query=norm(queryOverride===null?input.value:queryOverride);
   const choices=SEARCH_CHOICES[id]||[], selected=FILTER_SELECTIONS[id];
   const matches=choices.filter(item=>!query||norm(item.label).includes(query)||norm(item.value).includes(query)).slice(0,150);
-  const allButton=`<button type="button" class="search-option search-all-option" role="option" aria-pressed="${selected.size===0?'true':'false'}" data-filter-all="true"><span class="multi-check">${selected.size===0?'✓':''}</span><span class="search-option-label">All · Clear selections</span></button>`;
   const options=matches.map(item=>{
     const active=selected.has(item.value);
-    return `<button type="button" class="search-option" role="option" aria-pressed="${active?'true':'false'}" data-filter-value="${esc(item.value)}"><span class="multi-check">${active?'✓':''}</span><span class="search-option-label">${esc(item.label)}</span></button>`;
+    return `<label class="search-option"><input type="checkbox" data-filter-value="${esc(item.value)}" ${active?'checked':''}><span class="multi-check" aria-hidden="true">${active?'✓':''}</span><span class="search-option-label">${esc(item.label)}</span></label>`;
   }).join('');
-  panel.innerHTML=allButton+(options||'<div class="search-empty">No matching option</div>');
+  panel.innerHTML=`<div class="filter-dropdown-tools"><button type="button" data-filter-select-all="${id}">Select all</button><button type="button" data-filter-clear="${id}">Clear</button></div><div class="search-option-list" role="group" aria-label="${esc(cfgLabel(id))}">${options||'<div class="search-empty">No matching option</div>'}</div><div class="dropdown-advance"><button type="button" class="dropdown-enter-btn" data-filter-next="${id}">Enter / Next →</button></div>`;
   panel.hidden=false; input.setAttribute('aria-expanded','true');
 }
+function cfgLabel(id){return ({facultyStatusFilter:'Faculty status options',instructorFilter:'Instructor options',dayFilter:'Day options',typeFilter:'Class type options'})[id]||'Filter options';}
 function hideSearchSuggestions(id, clearQuery=true) {
   const panel=$(`${id}Suggestions`), input=$(id);
   if(panel) panel.hidden=true;
@@ -1903,6 +2028,14 @@ function applyFilterChange(id) {
   if(panel && !panel.hidden) showSearchSuggestions(id, $(id)?.value || '');
   if(currentData) renderResults();
 }
+function confirmSearchFilter(id) {
+  const order=['facultyStatusFilter','instructorFilter','dayFilter','typeFilter'];
+  const input=$(id);
+  hideSearchSuggestions(id,true);
+  const index=order.indexOf(id);
+  const next=index>=0&&index<order.length-1?$(order[index+1]):$('startTime');
+  if(next) next.focus();
+}
 function setupSearchableFilters() {
   for(const id of Object.keys(FILTER_CONFIG)) {
     const input=$(id), panel=$(`${id}Suggestions`), wrap=input?.closest('.search-select');
@@ -1912,7 +2045,7 @@ function setupSearchableFilters() {
     input.addEventListener('focus',()=>showSearchSuggestions(id,''));
     input.addEventListener('input',()=>showSearchSuggestions(id,input.value));
     input.addEventListener('keydown',event=>{
-      if(event.key==='Enter'){event.preventDefault();event.stopPropagation();return;}
+      if(event.key==='Enter'){event.preventDefault();event.stopPropagation();confirmSearchFilter(id);return;}
       if(event.key==='Escape'){hideSearchSuggestions(id);input.blur();return;}
       if(event.key==='ArrowDown'){
         if(panel.hidden) showSearchSuggestions(id,'');
@@ -1925,22 +2058,19 @@ function setupSearchableFilters() {
       if(panel.hidden){input.focus();showSearchSuggestions(id,'');}
       else hideSearchSuggestions(id,false);
     });
-    panel.addEventListener('pointerdown',event=>event.preventDefault());
     panel.addEventListener('click',event=>{
-      const all=event.target.closest('[data-filter-all]');
-      const option=event.target.closest('[data-filter-value]');
-      if(!all&&!option)return;
-      if(all) FILTER_SELECTIONS[id].clear();
-      else {
-        const value=option.dataset.filterValue;
-        const selected=FILTER_SELECTIONS[id], choices=SEARCH_CHOICES[id]||[];
-        // With no explicit selection, the current state is All. Choosing an
-        // option narrows the filter to that option; subsequent clicks add/remove.
-        if(!selected.size) selected.add(value);
-        else if(selected.has(value)) selected.delete(value);
-        else selected.add(value);
-        if(selected.size===choices.length) selected.clear();
-      }
+      const advance=event.target.closest('[data-filter-next]');
+      if(advance){confirmSearchFilter(id);return;}
+      const selectAll=event.target.closest('[data-filter-select-all]');
+      const clear=event.target.closest('[data-filter-clear]');
+      if(selectAll){const query=norm(input.value);for(const item of SEARCH_CHOICES[id]||[])if(!query||norm(item.label).includes(query)||norm(item.value).includes(query))FILTER_SELECTIONS[id].add(item.value);applyFilterChange(id);input.focus();return;}
+      if(clear){FILTER_SELECTIONS[id].clear();applyFilterChange(id);input.focus();return;}
+    });
+    panel.addEventListener('change',event=>{
+      const option=event.target.closest('input[data-filter-value]');
+      if(!option)return;
+      const value=option.dataset.filterValue, selected=FILTER_SELECTIONS[id];
+      if(option.checked) selected.add(value); else selected.delete(value);
       applyFilterChange(id);
       input.focus();
     });
@@ -1951,6 +2081,7 @@ function setupSearchableFilters() {
     });
   }
   document.addEventListener('click',event=>{
+    if(event.target.closest?.('.dropdown-enter-btn'))return;
     for(const id of Object.keys(FILTER_CONFIG)) {
       const wrap=$(id)?.closest('.search-select');
       if(wrap&&!wrap.contains(event.target)) hideSearchSuggestions(id);
@@ -1965,7 +2096,7 @@ function currentFilters() {
     statuses:FILTER_SELECTIONS.facultyStatusFilter
   };
 }
-function matchesSelection(selection, value) { return selection.size===0 || selection.has(value); }
+function matchesSelection(selection, value) { return selection.size === 0 || selection.has(value); }
 function matchesStatus(instructor, statusSelection) {
   return matchesSelection(statusSelection, facultyStatusForName(instructor));
 }
@@ -2251,7 +2382,7 @@ function leaveReplaceMode() { isReplacing=false;el.uploadControls.hidden=true;el
 function selectedMultiValues(){return [...document.querySelectorAll('#mutualInstructorSelect input:checked')].map(o=>o.value);}
 function updateMutualDropdownSummary(){const names=selectedMultiValues(),summary=$('mutualDropdownSummary');if(summary)summary.textContent=names.length?`${names.length} instructor${names.length===1?'':'s'} selected · ${names.slice(0,2).join(', ')}${names.length>2?'…':''}`:'Search and select instructors';}
 function selectedRoomSlotValues(){return [...document.querySelectorAll('#roomSlotOptionList input:checked')].map(o=>o.value);}
-function updateRoomSlotDropdownSummary(){const values=selectedRoomSlotValues(),summary=$('roomSlotDropdownSummary');if(summary)summary.textContent=values.length?`${values.length} time slot${values.length===1?'':'s'} selected`:'Choose day and time slots';}
+function updateRoomSlotDropdownSummary(){const values=selectedRoomSlotValues(),summary=$('roomSlotDropdownSummary');if(summary)summary.textContent=values.length?`${values.length} time slot${values.length===1?'':'s'} selected`:'Select day and time slots';}
 function renderPlanningTools(){
   if(!currentData)return;
   const multi=$('mutualInstructorSelect');
@@ -2259,26 +2390,20 @@ function renderPlanningTools(){
   const groups=new Map();
   currentData.sessions.forEach((session,index)=>{if(!session.room)return;const key=[session.dayCode,session.startMin,session.endMin].join('|');if(!groups.has(key))groups.set(key,[]);groups.get(key).push({session,index});});
   const weekdays=['MON','TUE','WED','THU','FRI'];
-  const options=[...groups.entries()].filter(([,items])=>items.length>1&&weekdays.includes(items[0].session.dayCode)).sort((a,b)=>weekdays.indexOf(a[1][0].session.dayCode)-weekdays.indexOf(b[1][0].session.dayCode)||a[1][0].session.startMin-b[1][0].session.startMin||a[1][0].session.endMin-b[1][0].session.endMin);
+  const options=[...groups.entries()].filter(([,items])=>items.length>1&&weekdays.includes(items[0].session.dayCode)).sort((a,b)=>weekdays.indexOf(a[1][0].session.dayCode)-weekdays.indexOf(b[1][0].session.dayCode)||a[1][0].session.startMin-b[1][0].session.startMin);
   const optionList=$('roomSlotOptionList');
-  if(optionList){
-    const old=new Set(selectedRoomSlotValues());
-    optionList.innerHTML=weekdays.filter(day=>options.some(([,items])=>items[0].session.dayCode===day)).map(day=>{
-      const dayOptions=options.filter(([,items])=>items[0].session.dayCode===day).sort((a,b)=>a[1][0].session.startMin-b[1][0].session.startMin||a[1][0].session.endMin-b[1][0].session.endMin);
-      return `<div class="room-slot-day"><div class="room-slot-day-heading">${DAY_NAMES[day]}</div>${dayOptions.map(([key,items])=>`<label class="room-slot-option"><input type="checkbox" value="${esc(key)}" ${old.has(key)?'checked':''}><span>${esc(items[0].session.start)}–${esc(items[0].session.end)} <small>${items.length} classes · ${new Set(items.map(x=>x.session.room)).size} rooms</small></span></label>`).join('')}</div>`;
-    }).join('') || '<div class="empty-state">No simultaneous room-assigned classes were found.</div>';
-    optionList.dataset.options=JSON.stringify(options.map(([key,items])=>({key,items:items.map(x=>x.index)})));
-    updateRoomSlotDropdownSummary();
-  }
+  if(optionList)optionList.dataset.options=JSON.stringify(options.map(([key,items])=>({key,day:items[0].session.dayCode,start:items[0].session.startMin,end:items[0].session.endMin,items:items.map(x=>x.index)})));
   renderRoomAvailabilityAnalysis();
+  renderVacantRoomFilterOptions();
+  renderVacantRoomsReport();
 }
 function renderRoomAvailabilityAnalysis(){
   const optionList=$('roomSlotOptionList'),preview=$('roomSwapPreview'),out=$('roomAnalysisResults');if(!optionList||!out)return;
   let groups=[];try{groups=JSON.parse(optionList.dataset.options||'[]')}catch(_){}
-  const selected=selectedRoomSlotValues();
-  const selectedGroups=groups.filter(g=>selected.includes(g.key));
+  const selectedDays=VACANT_FILTER_SELECTIONS.roomDays,selectedTimes=VACANT_FILTER_SELECTIONS.roomTimes;
+  const selectedGroups=groups.filter(g=>(!selectedDays.size||selectedDays.has(g.day))&&(!selectedTimes.size||[...selectedTimes].some(v=>{const [a,b]=v.split('|').map(Number);return g.start<b&&g.end>a;})));
   const indices=[...new Set(selectedGroups.flatMap(g=>g.items))];
-  if(!indices.length){preview.textContent='Select one or more day/time slots to review room availability.';out.innerHTML='<div class="empty-state">Choose a slot from the dropdown to see potential room-exchange pairs.</div>';return;}
+  if(!indices.length){preview.textContent='Select one or more days and time slots to review potential room exchanges.';out.innerHTML='<div class="empty-state">No simultaneous room-assigned classes match the selected days and time slots.</div>';return;}
   const sessions=currentData.sessions,eligible=[];
   for(const group of selectedGroups){
     const slotIndices=group.items;
@@ -2293,40 +2418,332 @@ function renderRoomAvailabilityAnalysis(){
   const allRooms=[...new Set(indices.map(i=>sessions[i].room).filter(Boolean))];
   const possibleRooms=[...new Set(eligible.flatMap(p=>[p.x.room,p.y.room]))];
   preview.innerHTML=`<div class="room-analysis-summary"><div class="room-analysis-stat"><strong>${eligible.length}</strong><span>possible class-pair exchanges</span></div><div class="room-analysis-stat"><strong>${possibleRooms.length}</strong><span>rooms available in a valid pair</span></div><div class="room-analysis-stat"><strong>${allRooms.length}</strong><span>rooms across selected slots</span></div></div><div>Showing room options only. No timetable changes will be made.</div>`;
-  out.innerHTML=eligible.length?eligible.map((p,i)=>`<div class="room-candidate"><div><strong>${esc(p.x.room)} ↔ ${esc(p.y.room)}</strong><small>${esc(p.x.day)} · ${esc(p.x.start)}–${esc(p.x.end)}</small><small>${esc(p.x.instructor)} · ${esc(p.x.courseCode||p.x.courseTitle||'Class')} (${esc(p.x.section||'')})</small><small>${esc(p.y.instructor)} · ${esc(p.y.courseCode||p.y.courseTitle||'Class')} (${esc(p.y.section||'')})</small></div><span class="room-available">Potential pair ${i+1}</span></div>`).join(''):'<div class="empty-state">No safe room-exchange pairs were found. One or both rooms may be occupied by another overlapping class.</div>';
+  const courseDisplay=session=>`${session.courseTitle||'Course title unavailable'}${session.section?' · Section '+session.section:''}`;
+  out.innerHTML=eligible.length?`<div class="room-table-wrap"><table class="room-availability-table">
+    <thead><tr><th>Day / time</th><th>Room pair</th><th>Class in first room</th><th>Class in second room</th><th>Result</th></tr></thead>
+    <tbody>${eligible.map((p,i)=>`<tr>
+      <td data-label="Day / time"><strong>${esc(p.x.day)}</strong><small>${esc(p.x.start)}–${esc(p.x.end)}</small></td>
+      <td data-label="Room pair"><span class="room-pair-chip">${esc(p.x.room)} ↔ ${esc(p.y.room)}</span></td>
+      <td data-label="Class in first room"><strong>${esc(p.x.instructor)}</strong><small>${esc(courseDisplay(p.x))}</small></td>
+      <td data-label="Class in second room"><strong>${esc(p.y.instructor)}</strong><small>${esc(courseDisplay(p.y))}</small></td>
+      <td data-label="Result"><span class="room-table-status">Potential exchange</span></td>
+    </tr>`).join('')}</tbody>
+  </table></div><p class="room-table-note">Each row shows two classes running at the same time. Both rooms have no other overlapping booking, so an exchange may be possible. This is an analysis only; no room assignment is changed.</p>`:'<div class="empty-state">No safe room-exchange pairs were found. One or both rooms may be occupied by another overlapping class.</div>';
 }
+function vacantFilterChoices(kind){
+  if(!currentData)return [];
+  if(kind==='days'||kind==='roomDays'){
+    const workdays=currentData.settings?.workdays||[];
+    return DAYS.filter(code=>workdays.includes(code)).map(code=>({value:code,label:DAY_NAMES[code]}));
+  }
+  if(kind==='times'||kind==='roomTimes'){ 
+    const start=Number(currentData.settings?.start??480),end=Number(currentData.settings?.end??1080),items=[];
+    for(let t=start;t+30<=end;t+=30)items.push({value:`${t}|${t+30}`,label:`${fmtTime(t)}–${fmtTime(t+30)}`});
+    return items;
+  }
+  const rooms=[...new Set((currentData.sessions||[]).map(session=>String(session.room||'').trim()).filter(Boolean))]
+    .sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'}));
+  return rooms.map(room=>({value:room,label:room}));
+}
+function vacantFilterPrefix(kind){return kind==='days'?'vacantDayFilter':kind==='times'?'vacantAvailableTimeFilter':kind==='roomDays'?'roomDayFilter':kind==='roomTimes'?'roomTimeFilter':'vacantRoomFilter';}
+function vacantFilterIds(kind){
+  const prefix=vacantFilterPrefix(kind);
+  return {input:$(prefix),panel:$(`${prefix}Suggestions`),chips:$(`${prefix}Selected`),wrap:$(prefix)?.closest('.vacant-search-select')};
+}
+function updateVacantFilterSummary(kind){
+  const ids=vacantFilterIds(kind),choices=vacantFilterChoices(kind),selected=VACANT_FILTER_SELECTIONS[kind];
+  if(!ids.chips||!ids.input)return;
+  const allSelected=selected.size===0||selected.size===choices.length;
+  if(allSelected){
+    const label=(kind==='days'||kind==='roomDays')?'All working days':kind==='rooms'?'All rooms':kind==='roomTimes'?'All time slots':'All available times';
+    ids.chips.innerHTML=`<span class="filter-all-chip">${label}</span>`;
+    ids.input.placeholder=label;
+    return;
+  }
+  const labels=new Map(choices.map(item=>[item.value,item.label]));
+  ids.chips.innerHTML=[...selected].map(value=>`<span class="filter-chip"><span>${esc(labels.get(value)||value)}</span><button type="button" data-vacant-remove="${esc(value)}" aria-label="Remove ${esc(labels.get(value)||value)}">×</button></span>`).join('');
+  ids.input.placeholder=selected.size?`${selected.size} selected · search to add more`:'No options selected';
+}
+function showVacantFilterOptions(kind,queryOverride=null){
+  const ids=vacantFilterIds(kind);if(!ids.input||!ids.panel)return;
+  const query=String(queryOverride===null?ids.input.value:queryOverride).trim().toLowerCase();
+  const choices=vacantFilterChoices(kind),selected=VACANT_FILTER_SELECTIONS[kind];
+  const options=choices.filter(item=>!query||item.label.toLowerCase().includes(query)||item.value.toLowerCase().includes(query)).map(item=>
+    `<label class="search-option"><input type="checkbox" data-vacant-value="${esc(item.value)}" ${selected.has(item.value)?'checked':''}><span class="multi-check" aria-hidden="true">${selected.has(item.value)?'✓':''}</span><span class="search-option-label">${esc(item.label)}</span></label>`
+  ).join('');
+  const label=(kind==='days'||kind==='roomDays')?'day':kind==='rooms'?'room':'30-minute time slot';
+  ids.panel.innerHTML=`<div class="filter-dropdown-tools"><button type="button" data-vacant-select-all="${kind}">Select all</button><button type="button" data-vacant-clear="${kind}">Clear</button></div><div class="search-option-list" role="group" aria-label="Vacant room ${label} options">${options||'<div class="search-empty">No matching option</div>'}</div><div class="dropdown-advance"><button type="button" class="dropdown-enter-btn" data-vacant-next="${kind}">Enter / ${kind==='times'?'Continue':'Next'} →</button></div>`;
+  ids.panel.hidden=false;ids.input.setAttribute('aria-expanded','true');
+}
+function hideVacantFilterOptions(kind,clearQuery=true){
+  const ids=vacantFilterIds(kind);if(ids.panel)ids.panel.hidden=true;
+  if(ids.input){ids.input.setAttribute('aria-expanded','false');if(clearQuery)ids.input.value='';}
+}
+function applyVacantFilterChange(kind){
+  updateVacantFilterSummary(kind);
+  const ids=vacantFilterIds(kind);
+  if(ids.panel&&!ids.panel.hidden)showVacantFilterOptions(kind,ids.input?.value||'');
+  if(kind==='roomDays'||kind==='roomTimes')renderRoomAvailabilityAnalysis();
+  else renderVacantRoomsReport();
+}
+function confirmVacantFilter(kind){
+  hideVacantFilterOptions(kind,true);
+  const next=kind==='days'?'vacantRoomFilter':kind==='rooms'?'vacantAvailableTimeFilter':kind==='roomDays'?'roomTimeFilter':kind==='roomTimes'?'roomTimeFilter':'vacantRoomMinDuration';
+  $(next)?.focus();
+}
+function renderVacantRoomFilterOptions(){
+  for(const kind of ['days','rooms','times','roomDays','roomTimes']){
+    const choices=vacantFilterChoices(kind),selected=VACANT_FILTER_SELECTIONS[kind];
+    const available=new Set(choices.map(item=>item.value));
+    if(kind==='rooms'){
+      // Newly encountered rooms are included by default; a user's explicit Clear remains respected.
+      for(const item of choices)if(!vacantKnownRoomValues.has(item.value))selected.add(item.value);
+      vacantKnownRoomValues=available;
+    }
+    for(const value of [...selected])if(!available.has(value))selected.delete(value);
+    updateVacantFilterSummary(kind);
+    const ids=vacantFilterIds(kind);
+    if(ids.panel&&!ids.panel.hidden)showVacantFilterOptions(kind,ids.input?.value||'');
+  }
+}
+function setupVacantRoomFilters(){
+  for(const kind of ['days','rooms','times','roomDays','roomTimes']){
+    const ids=vacantFilterIds(kind);if(!ids.input||!ids.panel||!ids.wrap)continue;
+    const toggle=ids.wrap.querySelector('.search-toggle');
+    ids.input.addEventListener('focus',()=>showVacantFilterOptions(kind,''));
+    ids.input.addEventListener('input',()=>showVacantFilterOptions(kind,ids.input.value));
+    ids.input.addEventListener('keydown',event=>{
+      if(event.key==='Enter'){event.preventDefault();event.stopPropagation();confirmVacantFilter(kind);}
+      else if(event.key==='Escape'){hideVacantFilterOptions(kind);ids.input.blur();}
+      else if(event.key==='ArrowDown'&&ids.panel.hidden){showVacantFilterOptions(kind,'');const first=ids.panel.querySelector('input[type=checkbox]');if(first){event.preventDefault();first.focus();}}
+    });
+    toggle?.addEventListener('click',event=>{event.preventDefault();if(ids.panel.hidden){ids.input.focus();showVacantFilterOptions(kind,'');}else hideVacantFilterOptions(kind,false);});
+    ids.panel.addEventListener('click',event=>{
+      if(event.target.closest('[data-vacant-next]')){confirmVacantFilter(kind);return;}
+      if(event.target.closest('[data-vacant-select-all]')){const q=String(ids.input.value||'').trim().toLowerCase();for(const item of vacantFilterChoices(kind))if(!q||item.label.toLowerCase().includes(q))VACANT_FILTER_SELECTIONS[kind].add(item.value);applyVacantFilterChange(kind);ids.input.focus();return;}
+      if(event.target.closest('[data-vacant-clear]')){VACANT_FILTER_SELECTIONS[kind].clear();applyVacantFilterChange(kind);ids.input.focus();return;}
+    });
+    ids.panel.addEventListener('change',event=>{
+      const option=event.target.closest('input[data-vacant-value]');if(!option)return;
+      const selected=VACANT_FILTER_SELECTIONS[kind];if(option.checked)selected.add(option.dataset.vacantValue);else selected.delete(option.dataset.vacantValue);
+      applyVacantFilterChange(kind);ids.input.focus();
+    });
+    ids.chips?.addEventListener('click',event=>{
+      const remove=event.target.closest('[data-vacant-remove]');if(!remove)return;
+      VACANT_FILTER_SELECTIONS[kind].delete(remove.dataset.vacantRemove);applyVacantFilterChange(kind);
+    });
+  }
+  document.addEventListener('click',event=>{
+    for(const kind of ['days','rooms','times','roomDays','roomTimes']){const ids=vacantFilterIds(kind);if(ids.wrap&&!ids.wrap.contains(event.target))hideVacantFilterOptions(kind);}
+  });
+  renderVacantRoomFilterOptions();
+}
+function renderVacantRoomsReport(){
+  const out=$('vacantRoomsReport'),count=$('vacantRoomCount');
+  if(!out||!count||!currentData)return;
+  const sessions=currentData.sessions||[];
+  const settings=currentData.settings||{};
+  const start=Number(settings.start??480),end=Number(settings.end??1080);
+  const workdays=(Array.isArray(settings.workdays)?settings.workdays:[]).filter(day=>DAYS.includes(day));
+  const minDuration=Number($('vacantRoomMinDuration')?.value||90);
+  const selectedDays=VACANT_FILTER_SELECTIONS.days,selectedRooms=VACANT_FILTER_SELECTIONS.rooms,selectedTimes=VACANT_FILTER_SELECTIONS.times;
+  const rooms=[...new Set(sessions.map(s=>String(s.room||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'}));
+  if(!rooms.length||!workdays.length||end<=start){
+    count.textContent='0 available periods';
+    out.innerHTML='<div class="empty-state">No room information is available in the current timetable.</div>';
+    return;
+  }
+  // Find free gaps independently for each room, then combine rooms with an identical window.
+  // This avoids hiding useful room openings just because another room becomes occupied.
+  const grouped=new Map();
+  for(const day of DAYS.filter(code=>workdays.includes(code)&&(!selectedDays.size||selectedDays.has(code)))){
+    for(const room of rooms.filter(value=>!selectedRooms.size||selectedRooms.has(value))){
+      const busy=sessions.filter(session=>session.dayCode===day&&String(session.room||'').trim()===room)
+        .map(session=>[Math.max(start,Number(session.startMin)),Math.min(end,Number(session.endMin))])
+        .filter(([a,b])=>Number.isFinite(a)&&Number.isFinite(b)&&b>a);
+      const merged=mergeIntervals(busy);
+      const gaps=[];let cursor=start;
+      for(const [a,b] of merged){
+        if(a>cursor&&a-cursor>=minDuration)gaps.push([cursor,a]);
+        cursor=Math.max(cursor,b);
+      }
+      if(cursor<end&&end-cursor>=minDuration)gaps.push([cursor,end]);
+      for(const [a,b] of gaps){
+        const key=[day,a,b].join('|');
+        if(!grouped.has(key))grouped.set(key,{dayCode:day,day:DAY_NAMES[day],startMin:a,endMin:b,duration:b-a,rooms:[]});
+        grouped.get(key).rooms.push(room);
+      }
+    }
+  }
+  let rows=[...grouped.values()].sort((a,b)=>DAYS.indexOf(a.dayCode)-DAYS.indexOf(b.dayCode)||a.startMin-b.startMin||b.duration-a.duration);
+  if(selectedTimes.size){
+    const chosen=[...selectedTimes].map(value=>value.split('|').map(Number));
+    rows=rows.filter(r=>chosen.some(([a,b])=>r.startMin<=a&&r.endMin>=b));
+  }
+  const totalRoomNames=new Set(rows.flatMap(row=>row.rooms));
+  count.textContent=`${rows.length} time window${rows.length===1?'':'s'} · ${totalRoomNames.size} rooms`;
+  if(!rows.length){
+    out.innerHTML=`<div class="empty-state">No vacant room periods of ${minDuration} minutes or longer were found during the selected working days and hours.</div>`;
+    return;
+  }
+  const activeDays=DAYS.filter(code=>workdays.includes(code)&&(!selectedDays.size||selectedDays.has(code)));
+  const trackHeight=420,span=Math.max(1,end-start),ticks=[];
+  for(let t=start;t<=end;t+=60)ticks.push(`<span class="week-hour-label" style="top:${((t-start)/span)*trackHeight}px">${esc(fmtTime(t))}</span>`);
+  const dayColumns=activeDays.map(day=>{
+    const dayRows=rows.filter(r=>r.dayCode===day);
+    const roomEvents=dayRows.flatMap(r=>r.rooms.map(room=>({room,startMin:r.startMin,endMin:r.endMin,day:r.day})));
+    roomEvents.sort((a,b)=>a.room.localeCompare(b.room,undefined,{numeric:true,sensitivity:'base'})||a.startMin-b.startMin||a.endMin-b.endMin);
+    const events=roomEvents.map(r=>{const title=`${r.day} · ${r.room} · ${fmtTime(r.startMin)}–${fmtTime(r.endMin)}`;return `<article class="vacant-room-opening" title="${esc(title)}"><strong>${esc(r.room)}</strong><span>${esc(fmtTime(r.startMin))}–${esc(fmtTime(r.endMin))}</span></article>`}).join('');
+    return `<section class="calendar-day vacant-calendar-day"><header class="calendar-day-head"><span>${esc(DAY_NAMES[day])}</span><small>${roomEvents.length} room openings</small></header><div class="vacant-calendar-track">${events||'<div class="calendar-no-classes">No vacant rooms</div>'}</div></section>`;
+  }).join('');
+  out.innerHTML=`<div class="mutual-calendar-heading"><strong>Available vacant rooms weekly calendar</strong><span>${totalRoomNames.size} rooms · ${rows.length} time windows</span></div><div class="week-calendar time-grid vacant-rooms-calendar" style="--day-count:${Math.max(1,activeDays.length)}"><div class="week-time-axis vacant-room-axis"><span>Room</span></div>${dayColumns}</div><div class="mutual-calendar-legend"><span></span> Vacant room period</div>`;
+}
+
 function findMutualFree(){
   const names=selectedMultiValues(),min=Number($('mutualMinDuration').value),out=$('mutualResults');
   if(names.length<2){out.innerHTML='<div class="empty-state">Please select at least two instructors.</div>';return;}
   const results=[];
-  for(const day of currentData.settings.workdays){const intervals=names.map(name=>currentData.free.filter(f=>f.instructor===name&&f.dayCode===day).map(f=>[f.startMin,f.startMin+f.duration]));if(intervals.some(x=>!x.length))continue;let common=intervals[0];for(const next of intervals.slice(1)){const intersections=[];for(const [a,b] of common)for(const [c,d] of next){const lo=Math.max(a,c),hi=Math.min(b,d);if(hi-lo>=min)intersections.push([lo,hi]);}common=intersections;}for(const [a,b] of common){if(b-a>=min)results.push({day:DAY_NAMES[day],from:fmtTime(a),until:fmtTime(b),duration:b-a});}}
-  out.innerHTML=results.length?results.map(r=>card(r.day,`${r.from} – ${r.until}`,`${Math.floor(r.duration/60)}h ${r.duration%60}m`,[[`${names.length} instructors available`],[names.join(' · ')]] )).join(''):'<div class="empty-state">No common free period meets the selected minimum duration for all selected instructors.</div>';
+  for(const day of DAYS.filter(code=>currentData.settings.workdays.includes(code))){
+    const intervals=names.map(name=>currentData.free.filter(f=>f.instructor===name&&f.dayCode===day).map(f=>[f.startMin,f.startMin+f.duration]));
+    if(intervals.some(x=>!x.length))continue;
+    let common=intervals[0];
+    for(const next of intervals.slice(1)){
+      const intersections=[];
+      for(const [a,b] of common)for(const [c,d] of next){const lo=Math.max(a,c),hi=Math.min(b,d);if(hi-lo>=min)intersections.push([lo,hi]);}
+      common=intersections;
+    }
+    for(const [a,b] of common){if(b-a>=min)results.push({dayCode:day,day:DAY_NAMES[day],from:fmtTime(a),until:fmtTime(b),startMin:a,endMin:b,duration:b-a});}
+  }
+  if(!results.length){out.innerHTML='<div class="empty-state">No common free period meets the selected minimum duration for all selected instructors.</div>';return;}
+  const activeDays=DAYS.filter(code=>currentData.settings.workdays.includes(code));
+  const start=Number(currentData.settings.start),end=Number(currentData.settings.end),span=Math.max(1,end-start),trackHeight=420;
+  const tickLabels=[];
+  for(let t=start;t<=end;t+=60){const top=((t-start)/span)*trackHeight;tickLabels.push(`<span class="week-hour-label" style="top:${top}px">${esc(fmtTime(t))}</span>`);}
+  const dayColumns=activeDays.map(code=>{
+    const dayResults=results.filter(r=>r.dayCode===code).sort((a,b)=>a.startMin-b.startMin);
+    const head=`<header class="calendar-day-head"><span>${esc(DAY_NAMES[code])}</span><small>${dayResults.length} free</small></header>`;
+    const events=dayResults.map(r=>{
+      const top=Math.max(0,((r.startMin-start)/span)*trackHeight);
+      const height=Math.max(22,((Math.min(r.endMin,end)-Math.max(r.startMin,start))/span)*trackHeight);
+      const duration=`${Math.floor(r.duration/60)}h ${r.duration%60?`${r.duration%60}m`:''}`.trim();
+      const title=`${r.day}: ${r.from}–${r.until} (${duration}) · ${names.join(', ')}`;
+      return `<article class="calendar-event mutual-free-event" style="top:${top}px;height:${height}px;left:2px;right:2px;width:auto" title="${esc(title)}" aria-label="${esc(title)}"><strong class="mutual-free-event-time">${esc(r.from)} – ${esc(r.until)}</strong><span class="mutual-free-event-duration">${esc(duration)} common free</span></article>`;
+    }).join('');
+    return `<section class="calendar-day mutual-free-day">${head}<div class="calendar-track mutual-free-track">${events||'<div class="calendar-no-classes">No common free time</div>'}</div></section>`;
+  }).join('');
+  out.innerHTML=`<div class="mutual-calendar-heading"><strong>Common free time calendar</strong><span>${results.length} shared opening${results.length===1?'':'s'} · ${names.length} instructors</span></div><div class="mutual-calendar-note">Green blocks show periods when every selected instructor is free. Select a block to view its exact time and instructor list.</div><div class="week-calendar time-grid mutual-free-calendar" style="--day-count:${activeDays.length}"><div class="week-time-axis">${tickLabels.join('')}</div>${dayColumns}</div><div class="mutual-calendar-legend"><span></span> Common free period</div><details class="mutual-calendar-instructors"><summary>Selected instructors (${names.length})</summary><div>${names.map(name=>`<span>${esc(name)}</span>`).join('')}</div></details>`;
+  out.querySelectorAll('.mutual-free-event').forEach((node,index)=>node.addEventListener('click',()=>{
+    const r=results[index];
+    const existing=out.querySelector('.mutual-selected-slot');
+    if(existing)existing.remove();
+    const detail=document.createElement('div');detail.className='mutual-selected-slot';
+    detail.textContent=`${r.day} · ${r.from}–${r.until} · ${Math.floor(r.duration/60)}h ${r.duration%60?`${r.duration%60}m`:''} · All ${names.length} selected instructors are free.`;
+    out.insertBefore(detail,out.querySelector('.mutual-calendar-legend'));
+  }));
 }
 
-document.addEventListener('keydown',event=>{if(event.key==='Enter' && event.target.matches('input,select') && !event.target.closest('form')){event.preventDefault();event.stopPropagation();}},true);
+function confirmMutualDropdown(){
+  const menu=$('mutualDropdownMenu');
+  if(!menu)return;
+  menu.hidden=true;$('mutualDropdownButton').setAttribute('aria-expanded','false');
+  $('mutualMinDuration').focus();
+  findMutualFree();
+}
+function confirmRoomSlotDropdown(){
+  const menu=$('roomSlotDropdownMenu');
+  if(!menu)return;
+  menu.hidden=true;$('roomSlotDropdownButton').setAttribute('aria-expanded','false');
+  renderRoomAvailabilityAnalysis();
+  $('roomSwapPreview').focus();
+}
+$('mutualConfirmBtn').addEventListener('click',confirmMutualDropdown);
+
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Enter')return;
+  const target=event.target;
+  // Makeup-room filters use the same Enter-to-proceed behavior as the main filters.
+  const vacantWrap=target.closest?.('.vacant-search-select');
+  if(vacantWrap){
+    const kind=vacantWrap.dataset.vacantFilter;
+    const input=kind==='days'?$('vacantDayFilter'):$('vacantRoomFilter');
+    const panel=kind==='days'?$('vacantDayFilterSuggestions'):$('vacantRoomFilterSuggestions');
+    if(panel&&!panel.hidden){
+      if(target.closest?.('[data-vacant-next]'))return;
+      event.preventDefault();event.stopImmediatePropagation();confirmVacantFilter(kind);return;
+    }
+  }
+  // The active open dropdown owns Enter, even when focus remains on Select all
+  // or Clear after a mouse click. The confirmation button keeps native activation.
+  const filterWrap=target.closest?.('.search-select');
+  if(filterWrap){
+    const id=filterWrap.querySelector('input[type=search]')?.id;
+    const panel=id&&$(`${id}Suggestions`);
+    if(panel&&!panel.hidden){
+      const confirm=target.closest?.('[data-filter-next]');
+      if(confirm)return;
+      event.preventDefault();event.stopImmediatePropagation();
+      if(id)confirmSearchFilter(id);
+      return;
+    }
+  }
+  const mutualMenu=target.closest?.('#mutualDropdownMenu');
+  if(mutualMenu&&!$('mutualDropdownMenu').hidden){
+    if(target.closest?.('#mutualConfirmBtn'))return;
+    event.preventDefault();event.stopImmediatePropagation();confirmMutualDropdown();return;
+  }
+
+  // Avoid accidental page/form actions when Enter is pressed in text inputs.
+  if(target.matches?.('input[type=search],input[type=text]')&&!target.closest('form')){
+    event.preventDefault();event.stopImmediatePropagation();
+  }
+},true);
+
 setupSearchableFilters();
+setupVacantRoomFilters();
 $('mutualDropdownButton').addEventListener('click',()=>{const menu=$('mutualDropdownMenu'),open=menu.hidden;menu.hidden=!open;$('mutualDropdownButton').setAttribute('aria-expanded',String(open));if(open)$('mutualInstructorSearch').focus();});
 $('mutualInstructorSearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('#mutualInstructorSelect .mutual-instructor-option').forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(q));});
-$('mutualInstructorSelect').addEventListener('change',updateMutualDropdownSummary);
-$('mutualSelectAll').addEventListener('click',()=>{document.querySelectorAll('#mutualInstructorSelect input').forEach(c=>{if(!c.closest('label').hidden)c.checked=true;});updateMutualDropdownSummary();});
-$('mutualClearAll').addEventListener('click',()=>{document.querySelectorAll('#mutualInstructorSelect input').forEach(c=>c.checked=false);updateMutualDropdownSummary();});
+$('mutualInstructorSelect').addEventListener('change',()=>{updateMutualDropdownSummary();findMutualFree();});
+$('mutualSelectAll').addEventListener('click',()=>{document.querySelectorAll('#mutualInstructorSelect input').forEach(c=>{if(!c.closest('label').hidden)c.checked=true;});updateMutualDropdownSummary();findMutualFree();});
+$('mutualClearAll').addEventListener('click',()=>{document.querySelectorAll('#mutualInstructorSelect input').forEach(c=>c.checked=false);updateMutualDropdownSummary();findMutualFree();});
 document.addEventListener('click',e=>{
   const mutualWrap=document.querySelector('#mutualDropdownButton')?.closest('.mutual-dropdown');
   if(mutualWrap&&!mutualWrap.contains(e.target)){$('mutualDropdownMenu').hidden=true;$('mutualDropdownButton').setAttribute('aria-expanded','false');}
-  const roomWrap=document.querySelector('.room-slot-dropdown');
-  if(roomWrap&&!roomWrap.contains(e.target)){$('roomSlotDropdownMenu').hidden=true;$('roomSlotDropdownButton').setAttribute('aria-expanded','false');}
 });
-$('findMutualBtn').addEventListener('click',findMutualFree);
-$('roomSlotDropdownButton').addEventListener('click',()=>{const menu=$('roomSlotDropdownMenu'),open=menu.hidden;menu.hidden=!open;$('roomSlotDropdownButton').setAttribute('aria-expanded',String(open));});
-$('roomSlotOptionList').addEventListener('change',()=>{updateRoomSlotDropdownSummary();renderRoomAvailabilityAnalysis();});
-$('roomSlotSelectAll').addEventListener('click',()=>{document.querySelectorAll('#roomSlotOptionList input').forEach(c=>c.checked=true);updateRoomSlotDropdownSummary();renderRoomAvailabilityAnalysis();});
-$('roomSlotClearAll').addEventListener('click',()=>{document.querySelectorAll('#roomSlotOptionList input').forEach(c=>c.checked=false);updateRoomSlotDropdownSummary();renderRoomAvailabilityAnalysis();});
+$('mutualMinDuration').addEventListener('change',findMutualFree);
+
+
+
+
+
+$('vacantRoomMinDuration').addEventListener('change',renderVacantRoomsReport);
 el.file.addEventListener('change',e=>loadFile(e.target.files[0]));
 el.analyze.addEventListener('click',analyze);
 el.recalc.addEventListener('click',recalculate);
 el.export.addEventListener('click',exportWorkbook);
 [el.start,el.end,el.min].forEach(n=>n.addEventListener('change',()=>{if(currentData)recalculate();}));
 document.querySelectorAll('#dayPills input').forEach(n=>n.addEventListener('change',()=>{if(currentData)recalculate();}));
+const planningRibbonTabs=[...document.querySelectorAll('#planningView .planning-ribbon')];
+function activatePlanningRibbon(btn){
+  planningRibbonTabs.forEach(tab=>{
+    const active=tab===btn;
+    tab.classList.toggle('active',active);
+    tab.setAttribute('aria-selected',String(active));
+    tab.tabIndex=active?0:-1;
+  });
+  document.querySelectorAll('#planningView .planning-subpanel').forEach(panel=>{
+    panel.hidden=panel.id!==btn.dataset.planningPanel;
+  });
+}
+planningRibbonTabs.forEach((btn,index)=>{
+  btn.addEventListener('click',()=>activatePlanningRibbon(btn));
+  btn.addEventListener('keydown',event=>{
+    if(event.key==='ArrowRight'||event.key==='ArrowLeft'){
+      event.preventDefault();
+      const next=planningRibbonTabs[(index+(event.key==='ArrowRight'?1:-1)+planningRibbonTabs.length)%planningRibbonTabs.length];
+      next.focus();activatePlanningRibbon(next);
+    }
+  });
+});
 document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===btn));
   document.querySelectorAll('.tab-panel').forEach(p=>{const active=p.id===btn.dataset.tab;p.hidden=!active;p.classList.toggle('active-panel',active);});
@@ -2336,5 +2753,153 @@ el.cancelReplace.addEventListener('click',leaveReplaceMode);
 initApp().catch(err=>setStatus(`Could not restore the saved timetable: ${err.message}`,'error'));
 
   </script>
+
+<style>
+/* v35: room availability in a clear comparison table */
+.room-table-wrap{width:100%;overflow-x:auto;border:1px solid #dce6ee;border-radius:9px;margin-top:8px;background:#fff}
+.room-availability-table{width:100%;min-width:610px;border-collapse:separate;border-spacing:0;font-size:10px;color:#29445a}
+.room-availability-table th{background:#eff4f8;color:#36546c;text-align:left;font-size:9px;font-weight:800;padding:8px 7px;border-bottom:1px solid #dce6ee;white-space:nowrap}
+.room-availability-table td{padding:7px;border-bottom:1px solid #edf1f4;vertical-align:top;line-height:1.25}
+.room-availability-table tbody tr:last-child td{border-bottom:0}
+.room-availability-table tbody tr:nth-child(even){background:#fafcfd}
+.room-availability-table td strong{display:block;font-size:10px;color:#173c59;font-weight:800}
+.room-availability-table td small{display:block;font-size:9px;color:#63788a;margin-top:3px;line-height:1.25;white-space:normal;overflow-wrap:anywhere}
+.room-pair-chip{display:inline-block;background:#edf4f8;border:1px solid #d9e5ed;border-radius:6px;padding:4px 6px;font-size:10px;font-weight:800;color:#173c59;white-space:nowrap}
+.room-table-status{display:inline-block;background:#eaf6ef;color:#176746;border:1px solid #d1eadb;border-radius:6px;padding:4px 6px;font-size:9px;font-weight:800;white-space:nowrap}
+.room-table-note{margin:7px 1px 2px;font-size:9px;line-height:1.4;color:#65798a}
+@media(max-width:560px){.room-availability-table{min-width:580px}.room-availability-table th,.room-availability-table td{padding:6px}}
+</style>
+
+
+<style>
+/* v36: eliminate horizontal scrolling and add an actionable makeup-room vacancy report */
+html,body{width:100%;max-width:100%;overflow-x:clip!important}
+body{min-width:0!important}
+img,svg,canvas,video,iframe{max-width:100%}
+.page-wrap,.workspace-grid,.workspace-sidebar,.workspace-main,.panel,.tab-panel,.planning-card,.room-swap-grid{min-width:0;max-width:100%}
+.calendar-scroll,.workspace-main .calendar-scroll{width:100%!important;max-width:100%!important;overflow-x:clip!important;overflow-y:visible!important}
+.week-calendar,.week-calendar.agenda-week,.week-calendar.time-grid{width:100%!important;max-width:100%!important;min-width:0!important}
+.week-calendar.agenda-week{grid-template-columns:repeat(var(--day-count),minmax(0,1fr))!important}
+.week-calendar.time-grid{grid-template-columns:38px repeat(var(--day-count),minmax(0,1fr))!important}
+.week-calendar .calendar-day{min-width:0!important;width:100%!important;max-width:100%!important}
+.room-swap-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.room-table-wrap,.vacant-room-table-wrap{width:100%;max-width:100%;overflow:visible!important}
+.room-availability-table{width:100%!important;min-width:0!important;max-width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}
+.room-availability-table th,.room-availability-table td{white-space:normal;overflow-wrap:anywhere;word-break:normal;min-width:0}
+.room-availability-table th:nth-child(1){width:14%}
+.room-availability-table th:nth-child(2){width:16%}
+.room-availability-table th:nth-child(3),.room-availability-table th:nth-child(4){width:26%}
+.room-availability-table th:nth-child(5){width:18%}
+.room-pair-chip,.room-table-status{white-space:normal;overflow-wrap:anywhere}
+.makeup-room-report{margin-top:16px;padding-top:13px;border-top:1px solid #e3eaf0;min-width:0}
+.makeup-room-report-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.makeup-room-report-heading h4{font-size:13px;color:#173c59;margin:0 0 3px}
+.makeup-room-report-heading p{font-size:10px;color:#65798a;margin:0}
+.vacant-room-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.vacant-room-controls label{font-size:10px;font-weight:800;color:#40576b;margin:0}
+.vacant-room-controls select{max-width:180px;min-width:140px;padding:6px 8px;border:1px solid #cbd8e3;border-radius:7px;background:#fff;color:#19364d;font-size:10px}
+.vacant-rooms-report{width:100%;min-width:0}
+.vacant-room-count{display:inline-block;padding:3px 6px;border-radius:6px;background:#eaf6ef;color:#176746;font-size:9px;font-weight:800;margin-bottom:3px}
+.vacant-room-table th:nth-child(1){width:17%}
+.vacant-room-table th:nth-child(2){width:25%}
+.vacant-room-table th:nth-child(3){width:43%}
+.vacant-room-table th:nth-child(4){width:15%}
+.vacant-room-table td small{display:block;margin-top:3px;color:#63788a;font-size:9px;line-height:1.25}
+@media(max-width:980px){
+  .room-swap-grid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:760px){
+  .week-calendar.agenda-week{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .week-calendar.time-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .week-calendar.time-grid .week-time-axis{display:none!important}
+  .week-calendar.time-grid .calendar-track{height:360px!important;min-height:360px!important}
+  .room-availability-table thead{display:none!important}
+  .room-availability-table,.room-availability-table tbody{display:block!important;width:100%!important}
+  .room-availability-table tbody tr{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0 0 8px;border:1px solid #e3eaf0;border-radius:8px;overflow:hidden;background:#fff}
+  .room-availability-table tbody td{display:block!important;width:auto!important;padding:7px!important;border-bottom:1px solid #edf1f4;min-width:0}
+  .room-availability-table tbody td::before{content:attr(data-label);display:block;font-size:8px;font-weight:800;color:#718392;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+  .room-availability-table tbody td:first-child{grid-column:1/-1;background:#f7fafc}
+  .room-availability-table tbody td strong{font-size:9px}
+  .room-availability-table tbody td small{font-size:8px}
+}
+@media(max-width:430px){
+  .week-calendar.agenda-week,.week-calendar.time-grid{grid-template-columns:minmax(0,1fr)!important}
+  .room-swap-grid{grid-template-columns:minmax(0,1fr)!important}
+  .makeup-room-report-heading{display:block}
+  .makeup-room-report-heading .count-chip{display:inline-block;margin-top:5px}
+}
+</style>
+
+
+<style>
+/* v37: makeup-room filters use the same multi-select dropdown pattern as main filters */
+.vacant-filter-controls{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:9px!important;width:100%;min-width:0;margin:8px 0!important}
+.vacant-filter-field{position:relative;min-width:0;width:100%}
+.vacant-filter-field>label{display:block!important;font-size:10px!important;font-weight:800!important;color:#40576b!important;margin:0 0 5px!important}
+.vacant-search-select{min-width:0;width:100%}
+.vacant-search-select .search-input-row{width:100%;min-width:0}
+.vacant-search-select input[type=search]{width:100%;min-width:0;min-height:36px!important;padding:7px 38px 7px 9px!important;border:1px solid #cbd8e3!important;border-radius:8px!important;font-size:10px!important}
+.vacant-search-select .search-toggle{top:3px!important;right:3px!important;width:29px!important;height:29px!important;border-radius:0 7px 7px 0!important;font-size:14px!important}
+.vacant-search-select .selected-chips{max-height:36px;overflow:auto;gap:3px}
+.vacant-search-select .filter-chip,.vacant-search-select .filter-all-chip{font-size:9px;padding:3px 6px}
+.vacant-search-select .search-options{max-height:280px;overflow:hidden}
+.vacant-search-select .search-option-list{max-height:205px;overflow:auto}
+.vacant-search-select .search-option{font-size:10px;padding:6px 7px}
+.vacant-duration-field select{width:100%;max-width:100%;min-width:0;min-height:36px;padding:7px 9px;border:1px solid #cbd8e3;border-radius:8px;background:#fff;color:#19364d;font-size:10px}
+.vacant-filter-help{display:block;color:#65798a;font-size:9px;line-height:1.35;margin:3px 0 8px}
+@media(max-width:600px){.vacant-filter-controls{grid-template-columns:minmax(0,1fr)!important;gap:7px!important}.vacant-search-select .search-options{position:relative;top:auto;left:auto;right:auto;margin-top:4px;box-shadow:0 5px 14px #173c5918}.vacant-search-select .selected-chips{max-height:30px}}
+
+/* v39 final overrides: standalone report and four responsive filter fields. */
+.standalone-makeup-report{grid-column:auto!important;margin:4px 0 8px!important;padding:12px!important;border:1px solid #dce5ed!important;border-radius:12px!important;background:#fff!important;min-width:0!important}
+.vacant-filter-controls{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:980px){.vacant-filter-controls{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){.vacant-filter-controls{grid-template-columns:minmax(0,1fr)!important}}
+</style>
 </body>
 </html>
+
+<style>
+.room-slot-split-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px}.room-slot-split-filters>div{min-width:0}.room-slot-split-filters label{display:block}.vacant-rooms-calendar{--day-count:5;min-width:0;width:100%;overflow:hidden}.vacant-calendar-event{background:#e7f5ed;border:1px solid #a8d8ba;color:#185b3b;display:flex;flex-direction:column;gap:2px;overflow:hidden;padding:4px;font-size:9px}.vacant-calendar-event strong{font-size:9px}.vacant-calendar-event span{font-weight:800}.vacant-calendar-event small{font-size:8px;line-height:1.1;overflow-wrap:anywhere}.vacant-calendar-track{position:relative;min-width:0}.vacant-calendar-day{min-width:0}.vacant-rooms-calendar .week-time-axis{min-width:48px}@media(max-width:760px){.room-slot-split-filters{grid-template-columns:1fr}.vacant-rooms-calendar{overflow-x:hidden}.vacant-calendar-event small{display:none}}
+
+</style>
+
+<style>
+/* v42: dedicated Vacant Rooms tab and stable, non-overlapping filter layout */
+.vacant-rooms-tab{overflow:visible!important;position:relative;isolation:isolate}
+.vacant-rooms-tab .standalone-makeup-report{width:100%;max-width:100%;margin:0!important;padding:14px!important;overflow:visible!important}
+.vacant-rooms-tab .makeup-room-report-heading{align-items:center;margin-bottom:14px}
+.vacant-rooms-tab .vacant-filter-controls{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row;align-items:start;gap:14px 16px!important;width:100%;margin:12px 0!important}
+.vacant-rooms-tab .vacant-filter-field{display:flex;flex-direction:column;align-self:start;gap:5px;min-width:0;width:100%;position:relative}
+.vacant-rooms-tab .vacant-filter-field>label{display:block;width:100%;margin:0!important;font-size:11px!important;line-height:1.3}
+.vacant-rooms-tab .vacant-search-select{display:flex;flex-direction:column;gap:5px;width:100%;min-width:0}
+.vacant-rooms-tab .vacant-search-select .search-input-row{width:100%;min-width:0}
+.vacant-rooms-tab .vacant-search-select input[type=search],
+.vacant-rooms-tab .vacant-duration-field select{width:100%;max-width:none;min-width:0;min-height:40px!important;padding:8px 40px 8px 10px!important;border:1px solid #cbd8e3!important;border-radius:9px!important;font-size:12px!important}
+.vacant-rooms-tab .vacant-duration-field select{padding-right:10px!important}
+.vacant-rooms-tab .vacant-search-select .search-toggle{top:4px!important;right:4px!important;width:32px!important;height:32px!important}
+.vacant-rooms-tab .vacant-search-select .selected-chips{min-height:22px;max-height:54px;overflow-y:auto;align-content:flex-start;gap:4px}
+.vacant-rooms-tab .vacant-search-select .search-options{position:absolute!important;top:calc(100% + 3px)!important;left:0!important;right:0!important;z-index:500!important;width:100%;max-height:300px!important;overflow:hidden!important;margin:0!important;background:#fff;box-shadow:0 12px 28px rgba(16,50,75,.2)}
+.vacant-rooms-tab .vacant-search-select .search-option-list{max-height:215px!important;overflow-y:auto!important;overscroll-behavior:contain}
+.vacant-rooms-tab .vacant-filter-help{display:block;margin:6px 0 12px;line-height:1.5}
+.vacant-rooms-tab .vacant-rooms-report{clear:both;margin-top:12px}
+.vacant-rooms-tab .vacant-rooms-calendar{margin-top:8px}
+/* Keep the room-exchange filters aligned using the same two-column rhythm. */
+#planningView .room-availability-filters{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 14px!important;align-items:start}
+#planningView .room-availability-filters .vacant-filter-field{min-width:0;width:100%}
+#planningView .room-availability-filters .search-options{z-index:500}
+@media(max-width:560px){
+ .vacant-rooms-tab .vacant-filter-controls,#planningView .room-availability-filters{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ .vacant-rooms-tab .makeup-room-report-heading{display:flex;align-items:flex-start;flex-direction:column}
+ .vacant-rooms-tab .vacant-search-select .selected-chips{max-height:44px}
+}
+
+/* v46: planning tools grouped into instructor, room swapping, and vacant-room ribbons */
+#planningView .planning-ribbon-bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 14px;padding:5px;background:#eaf1f6;border:1px solid #d8e4ec;border-radius:12px;}
+#planningView .planning-ribbon{display:block;width:100%;min-width:0;margin:0;padding:12px 10px;border:1px solid transparent;border-radius:9px;background:transparent;color:#39566d;font-size:13px;font-weight:800;line-height:1.25;text-align:center;cursor:pointer;}
+#planningView .planning-ribbon.active{background:linear-gradient(110deg,#174b70,#236d91);border-color:#174b70;color:#fff;box-shadow:0 3px 9px rgba(21,66,96,.2);}
+#planningView .planning-ribbon:focus-visible{outline:3px solid #8ec5e5;outline-offset:2px;}
+#planningView .planning-subpanel{min-width:0;width:100%;}
+#planningView .planning-subpanel[hidden]{display:none!important;}
+#planningView .planning-subpanel>.planning-card{width:100%;max-width:100%;margin:0!important;}
+@media(max-width:620px){#planningView .planning-ribbon-bar{grid-template-columns:1fr;gap:5px;padding:4px}#planningView .planning-ribbon{padding:10px 6px;font-size:12px}}
+</style>
